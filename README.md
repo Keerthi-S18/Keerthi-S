@@ -1,2 +1,2 @@
-# Keerthi-S
-This is my first Repository.
+# Keerthi pjt demo
+This is my first Git Repository.
