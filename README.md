@@ -1,2 +1,4 @@
-# Keerthi pjt demo
+# project-1 demo
 This is my first Git Repository.
+<br>
+Author-Keerthi S
